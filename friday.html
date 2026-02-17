@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Switch Case Example</title>
+</head>
+<body>
+
+<h2 id="result"></h2>
+
+<script>
+    let num = prompt("1 se 3 tak number enter karein");
+    num = Number(num);
+
+    let result = document.getElementById("result");
+
+    switch (num) {
+        case 1:
+            result.innerHTML = "Apple";
+            break;
+        case 2:
+            result.innerHTML = "pinapple";
+            break;
+        case 3:
+            result.innerHTML = "Mango";
+            break;
+        default:
+            result.innerHTML = "Sirf 1 se 3 tak number enter karein";
+    }
+</script>
+
+</body>
+</html>
